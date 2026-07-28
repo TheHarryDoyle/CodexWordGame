@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "factor-001",
+    "action": "Factor completely",
+    "expression": "x^3 + 2x^2 + 3x + 6",
+    "answer": "(x + 2)*(x^2 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-002",
+    "action": "Factor completely",
+    "expression": "x^3 + 5x^2 + 4x + 20",
+    "answer": "(x + 5)*(x^2 + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 5)*(x^2 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-003",
+    "action": "Factor completely",
+    "expression": "2x^3 + 4x^2 + 3x + 6",
+    "answer": "(x + 2)*(2*x^2 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(2*x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-004",
+    "action": "Factor completely",
+    "expression": "3x^3 + 6x^2 + 5x + 10",
+    "answer": "(x + 2)*(3*x^2 + 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(3*x^2 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-005",
+    "action": "Factor completely",
+    "expression": "x^3 - 4x^2 + 2x - 8",
+    "answer": "(x - 4)*(x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 4)*(x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-006",
+    "action": "Factor completely",
+    "expression": "x^3 + 7x^2 - x - 7",
+    "answer": "(x - 1)*(x + 1)*(x + 7)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 1)*(x + 1)*(x + 7)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-007",
+    "action": "Factor completely",
+    "expression": "2x^3 + 10x^2 + x + 5",
+    "answer": "(x + 5)*(2*x^2 + 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 5)*(2*x^2 + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-008",
+    "action": "Factor completely",
+    "expression": "4x^3 - 8x^2 + 3x - 6",
+    "answer": "(x - 2)*(4*x^2 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(4*x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-009",
+    "action": "Factor completely",
+    "expression": "x^3 + x^2 + 5x + 5",
+    "answer": "(x + 1)*(x^2 + 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 1)*(x^2 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-010",
+    "action": "Factor completely",
+    "expression": "6x^3 + 9x^2 + 4x + 6",
+    "answer": "(2*x + 3)*(3*x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (2*x + 3)*(3*x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-011",
+    "action": "Factor completely",
+    "expression": "x^3 - 3x^2 + 4x - 12",
+    "answer": "(x - 3)*(x^2 + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(x^2 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-012",
+    "action": "Factor completely",
+    "expression": "5x^3 + 15x^2 + 2x + 6",
+    "answer": "(x + 3)*(5*x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 3)*(5*x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-013",
+    "action": "Factor completely",
+    "expression": "x^3 + 4x^2 - 9x - 36",
+    "answer": "(x - 3)*(x + 3)*(x + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(x + 3)*(x + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-014",
+    "action": "Factor completely",
+    "expression": "2x^3 - 6x^2 + 5x - 15",
+    "answer": "(x - 3)*(2*x^2 + 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(2*x^2 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-015",
+    "action": "Factor completely",
+    "expression": "x^3 - 2x^2 + 7x - 14",
+    "answer": "(x - 2)*(x^2 + 7)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(x^2 + 7)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-016",
+    "action": "Factor completely",
+    "expression": "3x^3 + 12x^2 - x - 4",
+    "answer": "(x + 4)*(3*x^2 - 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 4)*(3*x^2 - 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-017",
+    "action": "Factor completely",
+    "expression": "x^3 + 6x^2 + 2x + 12",
+    "answer": "(x + 6)*(x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 6)*(x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-018",
+    "action": "Factor completely",
+    "expression": "4x^3 + 8x^2 - 5x - 10",
+    "answer": "(x + 2)*(4*x^2 - 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(4*x^2 - 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-019",
+    "action": "Factor completely",
+    "expression": "x^3 - 5x^2 - 3x + 15",
+    "answer": "(x - 5)*(x^2 - 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 5)*(x^2 - 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-020",
+    "action": "Factor completely",
+    "expression": "7x^3 + 14x^2 + x + 2",
+    "answer": "(x + 2)*(7*x^2 + 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(7*x^2 + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-021",
+    "action": "Factor completely",
+    "expression": "x^3 + x^2 - 16x - 16",
+    "answer": "(x - 4)*(x + 1)*(x + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 4)*(x + 1)*(x + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-022",
+    "action": "Factor completely",
+    "expression": "2x^3 - 4x^2 - 9x + 18",
+    "answer": "(x - 2)*(2*x^2 - 9)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(2*x^2 - 9)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-023",
+    "action": "Factor completely",
+    "expression": "3x^3 - 9x^2 + 2x - 6",
+    "answer": "(x - 3)*(3*x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(3*x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-024",
+    "action": "Factor completely",
+    "expression": "x^3 + 8x^2 - 4x - 32",
+    "answer": "(x - 2)*(x + 2)*(x + 8)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(x + 2)*(x + 8)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-025",
+    "action": "Factor completely",
+    "expression": "5x^3 - 10x^2 + 7x - 14",
+    "answer": "(x - 2)*(5*x^2 + 7)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(5*x^2 + 7)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "easy"
+  },
+  {
+    "id": "factor-026",
+    "action": "Factor completely",
+    "expression": "x^4 + 3x^3 + 2x + 6",
+    "answer": "(x + 3)*(x^3 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 3)*(x^3 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-027",
+    "action": "Factor completely",
+    "expression": "x^4 - 5x^3 + 4x - 20",
+    "answer": "(x - 5)*(x^3 + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 5)*(x^3 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-028",
+    "action": "Factor completely",
+    "expression": "2x^4 + 6x^3 + x + 3",
+    "answer": "(x + 3)*(2*x^3 + 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 3)*(2*x^3 + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-029",
+    "action": "Factor completely",
+    "expression": "3x^4 - 12x^3 + 5x - 20",
+    "answer": "(x - 4)*(3*x^3 + 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 4)*(3*x^3 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-030",
+    "action": "Factor completely",
+    "expression": "x^4 + x^3 - 9x - 9",
+    "answer": "(x + 1)*(x^3 - 9)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 1)*(x^3 - 9)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-031",
+    "action": "Factor completely",
+    "expression": "4x^4 + 8x^3 - 3x - 6",
+    "answer": "(x + 2)*(4*x^3 - 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(4*x^3 - 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-032",
+    "action": "Factor completely",
+    "expression": "x^4 + 2x^3 + 5x + 10",
+    "answer": "(x + 2)*(x^3 + 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(x^3 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-033",
+    "action": "Factor completely",
+    "expression": "6x^4 - 18x^3 + x - 3",
+    "answer": "(x - 3)*(6*x^3 + 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(6*x^3 + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-034",
+    "action": "Factor completely",
+    "expression": "x^4 - 4x^3 + 7x - 28",
+    "answer": "(x - 4)*(x^3 + 7)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 4)*(x^3 + 7)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-035",
+    "action": "Factor completely",
+    "expression": "2x^4 + 10x^3 - 3x - 15",
+    "answer": "(x + 5)*(2*x^3 - 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 5)*(2*x^3 - 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-036",
+    "action": "Factor completely",
+    "expression": "x^4 + 6x^3 - 4x - 24",
+    "answer": "(x + 6)*(x^3 - 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 6)*(x^3 - 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-037",
+    "action": "Factor completely",
+    "expression": "5x^4 - 15x^3 + 2x - 6",
+    "answer": "(x - 3)*(5*x^3 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(5*x^3 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-038",
+    "action": "Factor completely",
+    "expression": "x^4 - 2x^3 + x^2 - 2x",
+    "answer": "x*(x - 2)*(x^2 + 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: x*(x - 2)*(x^2 + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-039",
+    "action": "Factor completely",
+    "expression": "3x^4 + 9x^3 + 2x^2 + 6x",
+    "answer": "x*(x + 3)*(3*x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: x*(x + 3)*(3*x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-040",
+    "action": "Factor completely",
+    "expression": "x^4 + 4x^3 - 16x - 64",
+    "answer": "(x + 4)*(x^3 - 16)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 4)*(x^3 - 16)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-041",
+    "action": "Factor completely",
+    "expression": "2x^4 - 8x^3 + 5x^2 - 20x",
+    "answer": "x*(x - 4)*(2*x^2 + 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: x*(x - 4)*(2*x^2 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-042",
+    "action": "Factor completely",
+    "expression": "x^4 - x^3 + 6x - 6",
+    "answer": "(x - 1)*(x^3 + 6)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 1)*(x^3 + 6)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-043",
+    "action": "Factor completely",
+    "expression": "7x^4 + 14x^3 - 3x - 6",
+    "answer": "(x + 2)*(7*x^3 - 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(7*x^3 - 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-044",
+    "action": "Factor completely",
+    "expression": "x^4 + 5x^3 + 3x + 15",
+    "answer": "(x + 5)*(x^3 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 5)*(x^3 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-045",
+    "action": "Factor completely",
+    "expression": "4x^4 - 12x^3 + x - 3",
+    "answer": "(x - 3)*(4*x^3 + 1)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(4*x^3 + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-046",
+    "action": "Factor completely",
+    "expression": "x^4 + 2x^3 - 25x - 50",
+    "answer": "(x + 2)*(x^3 - 25)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(x^3 - 25)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-047",
+    "action": "Factor completely",
+    "expression": "3x^4 - 6x^3 - 7x + 14",
+    "answer": "(x - 2)*(3*x^3 - 7)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(3*x^3 - 7)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-048",
+    "action": "Factor completely",
+    "expression": "x^4 - 7x^3 + 2x - 14",
+    "answer": "(x - 7)*(x^3 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 7)*(x^3 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-049",
+    "action": "Factor completely",
+    "expression": "5x^4 + 10x^3 + 4x + 8",
+    "answer": "(x + 2)*(5*x^3 + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(5*x^3 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-050",
+    "action": "Factor completely",
+    "expression": "x^4 + 3x^3 - 16x - 48",
+    "answer": "(x + 3)*(x^3 - 16)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 3)*(x^3 - 16)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "medium"
+  },
+  {
+    "id": "factor-051",
+    "action": "Factor completely",
+    "expression": "x^4 + 6x^3 + 9x^2 - 4",
+    "answer": "(x + 1)*(x + 2)*(x^2 + 3*x - 2)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x + 1)*(x + 2)*(x^2 + 3*x - 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-052",
+    "action": "Factor completely",
+    "expression": "x^4 - 10x^2 + 9",
+    "answer": "(x - 3)*(x - 1)*(x + 1)*(x + 3)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 3)*(x - 1)*(x + 1)*(x + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-053",
+    "action": "Factor completely",
+    "expression": "x^4 + 5x^2 + 4",
+    "answer": "(x^2 + 1)*(x^2 + 4)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x^2 + 1)*(x^2 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-054",
+    "action": "Factor completely",
+    "expression": "x^4 - 13x^2 + 36",
+    "answer": "(x - 3)*(x - 2)*(x + 2)*(x + 3)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 3)*(x - 2)*(x + 2)*(x + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-055",
+    "action": "Factor completely",
+    "expression": "x^4 + 2x^3 - 7x^2 - 8x + 12",
+    "answer": "(x - 2)*(x - 1)*(x + 2)*(x + 3)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 2)*(x - 1)*(x + 2)*(x + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-056",
+    "action": "Factor completely",
+    "expression": "x^4 - 3x^3 - 10x^2 + 24x",
+    "answer": "x*(x - 4)*(x - 2)*(x + 3)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: x*(x - 4)*(x - 2)*(x + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-057",
+    "action": "Factor completely",
+    "expression": "x^4 + 4x^3 - 2x^2 - 12x + 9",
+    "answer": "(x - 1)^2*(x + 3)^2",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 1)^2*(x + 3)^2",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-058",
+    "action": "Factor completely",
+    "expression": "x^4 - 2x^3 - 11x^2 + 12x + 36",
+    "answer": "(x - 3)^2*(x + 2)^2",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 3)^2*(x + 2)^2",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-059",
+    "action": "Factor completely",
+    "expression": "2x^4 + 7x^3 - 4x^2 - 27x - 18",
+    "answer": "(x - 2)*(x + 1)*(x + 3)*(2*x + 3)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 2)*(x + 1)*(x + 3)*(2*x + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-060",
+    "action": "Factor completely",
+    "expression": "3x^4 - 5x^3 - 16x^2 + 20x + 16",
+    "answer": "(x - 2)*(x + 2)*(3*x^2 - 5*x - 4)",
+    "steps": [
+      "Look for a lower-degree substitution or rational-root pattern.",
+      "Complete factorization: (x - 2)*(x + 2)*(3*x^2 - 5*x - 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-061",
+    "action": "Factor completely",
+    "expression": "x^5 + 2x^4 - 9x - 18",
+    "answer": "(x + 2)*(x^2 - 3)*(x^2 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 2)*(x^2 - 3)*(x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-062",
+    "action": "Factor completely",
+    "expression": "x^5 - 4x^4 + 3x - 12",
+    "answer": "(x - 4)*(x^4 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 4)*(x^4 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-063",
+    "action": "Factor completely",
+    "expression": "2x^5 + 6x^4 - 5x - 15",
+    "answer": "(x + 3)*(2*x^4 - 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 3)*(2*x^4 - 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-064",
+    "action": "Factor completely",
+    "expression": "x^5 + x^4 - 16x - 16",
+    "answer": "(x - 2)*(x + 1)*(x + 2)*(x^2 + 4)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(x + 1)*(x + 2)*(x^2 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-065",
+    "action": "Factor completely",
+    "expression": "3x^5 - 9x^4 + 2x - 6",
+    "answer": "(x - 3)*(3*x^4 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(3*x^4 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-066",
+    "action": "Factor completely",
+    "expression": "x^5 + 5x^4 - 4x - 20",
+    "answer": "(x + 5)*(x^2 - 2)*(x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x + 5)*(x^2 - 2)*(x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-067",
+    "action": "Factor completely",
+    "expression": "x^6 - 7x^3 - 8",
+    "answer": "(x - 2)*(x + 1)*(x^2 - x + 1)*(x^2 + 2*x + 4)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x - 2)*(x + 1)*(x^2 - x + 1)*(x^2 + 2*x + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-068",
+    "action": "Factor completely",
+    "expression": "x^6 + 5x^3 + 6",
+    "answer": "(x^3 + 2)*(x^3 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^3 + 2)*(x^3 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-069",
+    "action": "Factor completely",
+    "expression": "x^6 - 13x^3 + 36",
+    "answer": "(x^3 - 9)*(x^3 - 4)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^3 - 9)*(x^3 - 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-070",
+    "action": "Factor completely",
+    "expression": "x^6 - 64",
+    "answer": "(x - 2)*(x + 2)*(x^2 - 2*x + 4)*(x^2 + 2*x + 4)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x - 2)*(x + 2)*(x^2 - 2*x + 4)*(x^2 + 2*x + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-071",
+    "action": "Factor completely",
+    "expression": "x^6 + 8x^3 + 16",
+    "answer": "(x^3 + 4)^2",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^3 + 4)^2",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-072",
+    "action": "Factor completely",
+    "expression": "x^6 - 2x^3 - 15",
+    "answer": "(x^3 - 5)*(x^3 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^3 - 5)*(x^3 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-073",
+    "action": "Factor completely",
+    "expression": "x^6 + x^3 - 20",
+    "answer": "(x^3 - 4)*(x^3 + 5)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^3 - 4)*(x^3 + 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-074",
+    "action": "Factor completely",
+    "expression": "x^6 - 9x^4 + 20x^2",
+    "answer": "x^2*(x - 2)*(x + 2)*(x^2 - 5)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: x^2*(x - 2)*(x + 2)*(x^2 - 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-075",
+    "action": "Factor completely",
+    "expression": "x^8 - 10x^4 + 9",
+    "answer": "(x - 1)*(x + 1)*(x^2 - 3)*(x^2 + 1)*(x^2 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x - 1)*(x + 1)*(x^2 - 3)*(x^2 + 1)*(x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "hard"
+  },
+  {
+    "id": "factor-076",
+    "action": "Factor completely",
+    "expression": "x^4 + 4x^3 + 6x^2 + 4x + 1",
+    "answer": "(x + 1)^4",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x + 1)^4",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-077",
+    "action": "Factor completely",
+    "expression": "x^4 - 4x^3 + 6x^2 - 4x + 1",
+    "answer": "(x - 1)^4",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x - 1)^4",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-078",
+    "action": "Factor completely",
+    "expression": "x^4 + 8x^3 + 24x^2 + 32x + 16",
+    "answer": "(x + 2)^4",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x + 2)^4",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-079",
+    "action": "Factor completely",
+    "expression": "x^4 - 8x^3 + 24x^2 - 32x + 16",
+    "answer": "(x - 2)^4",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x - 2)^4",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-080",
+    "action": "Factor completely",
+    "expression": "x^5 + 5x^4 + 10x^3 + 10x^2 + 5x + 1",
+    "answer": "(x + 1)^5",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x + 1)^5",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-081",
+    "action": "Factor completely",
+    "expression": "x^5 - 5x^4 + 10x^3 - 10x^2 + 5x - 1",
+    "answer": "(x - 1)^5",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x - 1)^5",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-082",
+    "action": "Factor completely",
+    "expression": "x^6 + 3x^5 - 5x^3 - 15x^2",
+    "answer": "x^2*(x + 3)*(x^3 - 5)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: x^2*(x + 3)*(x^3 - 5)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-083",
+    "action": "Factor completely",
+    "expression": "2x^6 - 8x^5 + 3x^2 - 12x",
+    "answer": "x*(x - 4)*(2*x^4 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: x*(x - 4)*(2*x^4 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-084",
+    "action": "Factor completely",
+    "expression": "x^6 + 4x^5 - 9x^2 - 36x",
+    "answer": "x*(x + 4)*(x^2 - 3)*(x^2 + 3)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: x*(x + 4)*(x^2 - 3)*(x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-085",
+    "action": "Factor completely",
+    "expression": "3x^6 - 6x^5 - 12x^2 + 24x",
+    "answer": "3*x*(x - 2)*(x^2 - 2)*(x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: 3*x*(x - 2)*(x^2 - 2)*(x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-086",
+    "action": "Factor completely",
+    "expression": "x^6 - 3x^5 + 2x^4 - 4x^2 + 12x - 8",
+    "answer": "(x - 2)*(x - 1)*(x^2 - 2)*(x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 2)*(x - 1)*(x^2 - 2)*(x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-087",
+    "action": "Factor completely",
+    "expression": "x^6 + 2x^5 - 15x^4 - 4x^2 - 8x + 60",
+    "answer": "(x - 3)*(x + 5)*(x^2 - 2)*(x^2 + 2)",
+    "steps": [
+      "Look for factoring by grouping.",
+      "Complete factorization: (x - 3)*(x + 5)*(x^2 - 2)*(x^2 + 2)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-088",
+    "action": "Factor completely",
+    "expression": "x^8 - 2x^6 - 15x^4",
+    "answer": "x^4*(x^2 - 5)*(x^2 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: x^4*(x^2 - 5)*(x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-089",
+    "action": "Factor completely",
+    "expression": "x^8 + 5x^6 + 6x^4",
+    "answer": "x^4*(x^2 + 2)*(x^2 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: x^4*(x^2 + 2)*(x^2 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-090",
+    "action": "Factor completely",
+    "expression": "x^8 - 13x^6 + 36x^4",
+    "answer": "x^4*(x - 3)*(x - 2)*(x + 2)*(x + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: x^4*(x - 3)*(x - 2)*(x + 2)*(x + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-091",
+    "action": "Factor completely",
+    "expression": "x^8 - 81",
+    "answer": "(x^2 - 3)*(x^2 + 3)*(x^4 + 9)",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x^2 - 3)*(x^2 + 3)*(x^4 + 9)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-092",
+    "action": "Factor completely",
+    "expression": "x^10 - 32x^5 + 256",
+    "answer": "(x^5 - 16)^2",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^5 - 16)^2",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-093",
+    "action": "Factor completely",
+    "expression": "x^12 - 10x^6 + 9",
+    "answer": "(x - 1)*(x + 1)*(x^3 - 3)*(x^3 + 3)*(x^2 - x + 1)*(x^2 + x + 1)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x - 1)*(x + 1)*(x^3 - 3)*(x^3 + 3)*(x^2 - x + 1)*(x^2 + x + 1)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-094",
+    "action": "Factor completely",
+    "expression": "x^12 + 5x^6 + 6",
+    "answer": "(x^6 + 2)*(x^6 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^6 + 2)*(x^6 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-095",
+    "action": "Factor completely",
+    "expression": "x^12 - 13x^6 + 36",
+    "answer": "(x^3 - 3)*(x^3 - 2)*(x^3 + 2)*(x^3 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: (x^3 - 3)*(x^3 - 2)*(x^3 + 2)*(x^3 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-096",
+    "action": "Factor completely",
+    "expression": "x^12 - 64",
+    "answer": "(x^2 - 2)*(x^2 + 2)*(x^4 - 2*x^2 + 4)*(x^4 + 2*x^2 + 4)",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x^2 - 2)*(x^2 + 2)*(x^4 - 2*x^2 + 4)*(x^4 + 2*x^2 + 4)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-097",
+    "action": "Factor completely",
+    "expression": "x^9 + 3x^6 + 3x^3 + 1",
+    "answer": "(x + 1)^3*(x^2 - x + 1)^3",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x + 1)^3*(x^2 - x + 1)^3",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-098",
+    "action": "Factor completely",
+    "expression": "x^9 - 3x^6 + 3x^3 - 1",
+    "answer": "(x - 1)^3*(x^2 + x + 1)^3",
+    "steps": [
+      "Look for a special-product or binomial pattern.",
+      "Complete factorization: (x - 1)^3*(x^2 + x + 1)^3",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-099",
+    "action": "Factor completely",
+    "expression": "x^12 - 2x^9 - 15x^6",
+    "answer": "x^6*(x^3 - 5)*(x^3 + 3)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: x^6*(x^3 - 5)*(x^3 + 3)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  },
+  {
+    "id": "factor-100",
+    "action": "Factor completely",
+    "expression": "x^12 + 4x^9 - 21x^6",
+    "answer": "x^6*(x^3 - 3)*(x^3 + 7)",
+    "steps": [
+      "Look for a common factor followed by polynomial substitution.",
+      "Complete factorization: x^6*(x^3 - 3)*(x^3 + 7)",
+      "Expanding these factors reproduces the original polynomial."
+    ],
+    "level": "very_hard"
+  }
+]

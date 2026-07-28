@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Codex Study Hub Rosetta Focus",
+  "version": "1.0.0",
+  "description": "Reports focused Rosetta Stone time to the local Codex Study Hub.",
+  "minimum_chrome_version": "120",
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "permissions": [
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://totale.rosettastone.com/*",
+    "http://127.0.0.1:8000/*"
+  ]
+}

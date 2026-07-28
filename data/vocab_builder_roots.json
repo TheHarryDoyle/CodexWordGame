@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "curated_units": 1,
+    "curated_root_groups": 8,
+    "curated_headwords": 32,
+    "pending_root_groups": 251
+  },
+  "roots": [
+    {
+      "id": "unit-01-bene",
+      "unit": 1,
+      "canonical_root": "BENE",
+      "variants": [
+        "BENE"
+      ],
+      "origin": "Latin",
+      "meaning": "well; good",
+      "meaning_keywords": [
+        "well",
+        "good"
+      ],
+      "memory_aid": "A benefactor does good for someone; bene points toward benefit.",
+      "linked_words": [
+        "benediction",
+        "benefactor",
+        "beneficiary",
+        "benevolence"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "easy"
+    },
+    {
+      "id": "unit-01-am",
+      "unit": 1,
+      "canonical_root": "AM",
+      "variants": [
+        "AM"
+      ],
+      "origin": "Latin",
+      "meaning": "love; friendship",
+      "meaning_keywords": [
+        "love",
+        "friendship"
+      ],
+      "memory_aid": "Amicable people act like friends; am carries affection or friendly feeling.",
+      "linked_words": [
+        "amicable",
+        "enamored",
+        "amorous",
+        "paramour"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "easy"
+    },
+    {
+      "id": "unit-01-bell",
+      "unit": 1,
+      "canonical_root": "BELL",
+      "variants": [
+        "BELL"
+      ],
+      "origin": "Latin",
+      "meaning": "war",
+      "meaning_keywords": [
+        "war",
+        "fighting"
+      ],
+      "memory_aid": "Bellicose speech sounds ready for battle; bell signals war.",
+      "linked_words": [
+        "antebellum",
+        "bellicose",
+        "belligerence",
+        "rebellion"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "easy"
+    },
+    {
+      "id": "unit-01-pac",
+      "unit": 1,
+      "canonical_root": "PAC",
+      "variants": [
+        "PAC"
+      ],
+      "origin": "Latin",
+      "meaning": "peace; agreement",
+      "meaning_keywords": [
+        "peace",
+        "agreement"
+      ],
+      "memory_aid": "A pact tries to settle conflict; pac points toward peace or agreement.",
+      "linked_words": [
+        "pacify",
+        "pacifist",
+        "pact",
+        "pace"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "easy"
+    },
+    {
+      "id": "unit-01-crim",
+      "unit": 1,
+      "canonical_root": "CRIM",
+      "variants": [
+        "CRIM"
+      ],
+      "origin": "Latin",
+      "meaning": "crime; accusation",
+      "meaning_keywords": [
+        "crime",
+        "accusation",
+        "fault"
+      ],
+      "memory_aid": "To incriminate someone is to accuse them of a crime; crim marks blame.",
+      "linked_words": [
+        "criminology",
+        "decriminalize",
+        "incriminate",
+        "recrimination"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "medium"
+    },
+    {
+      "id": "unit-01-prob",
+      "unit": 1,
+      "canonical_root": "PROB",
+      "variants": [
+        "PROB"
+      ],
+      "origin": "Latin",
+      "meaning": "prove; test; honesty",
+      "meaning_keywords": [
+        "prove",
+        "test",
+        "honesty",
+        "integrity"
+      ],
+      "memory_aid": "Probity is proven integrity; prob asks whether something stands the test.",
+      "linked_words": [
+        "approbation",
+        "probate",
+        "probity",
+        "reprobate"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "medium"
+    },
+    {
+      "id": "unit-01-grav",
+      "unit": 1,
+      "canonical_root": "GRAV",
+      "variants": [
+        "GRAV"
+      ],
+      "origin": "Latin",
+      "meaning": "heavy; serious",
+      "meaning_keywords": [
+        "heavy",
+        "weighty",
+        "serious"
+      ],
+      "memory_aid": "Gravity gives weight; grav can make a word feel heavy or serious.",
+      "linked_words": [
+        "grave",
+        "gravitas",
+        "gravitate",
+        "aggravate"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "easy"
+    },
+    {
+      "id": "unit-01-lev",
+      "unit": 1,
+      "canonical_root": "LEV",
+      "variants": [
+        "LEV"
+      ],
+      "origin": "Latin",
+      "meaning": "light; lift",
+      "meaning_keywords": [
+        "light",
+        "lift",
+        "raise"
+      ],
+      "memory_aid": "An elevator lifts; lev often points to raising or making lighter.",
+      "linked_words": [
+        "alleviate",
+        "elevation",
+        "cantilever",
+        "levity"
+      ],
+      "curation_status": "curated_original",
+      "difficulty": "easy"
+    }
+  ]
+}

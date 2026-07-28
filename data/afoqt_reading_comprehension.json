@@ -1,0 +1,832 @@
+[
+  {
+    "passage_id": "afoqt-rc-p01",
+    "title": "Restoring a Salt Marsh",
+    "passage": "Early marsh-restoration projects often measured success by acres planted. That measure was convenient but incomplete. A marsh can contain plenty of vegetation and still fail to slow storm water or shelter juvenile fish if roads and undersized culverts prevent tides from moving through it. In one coastal project, engineers first mapped how water entered and left the damaged marsh. They reopened several tidal channels, replaced two restrictive culverts, and planted only those bare areas unlikely to recover on their own. Within three years, native grasses had spread beyond the planted plots, and fish were using channels that had previously gone dry at low tide. The broader grass beds also helped attenuate wave energy. The project did not prove that planting was useless. Rather, it showed that restoring water flow allowed natural processes to do much of the work. Because storms and sediment patterns change, the team continued monitoring the site instead of treating the initial gains as permanent.",
+    "questions": [
+      {
+        "id": "afoqt-rc-001",
+        "question_type": "main_idea",
+        "prompt": "Which statement best expresses the main idea of the passage?",
+        "choices": {
+          "A": "Marsh restoration is strongest when it restores natural processes and monitors the results over time.",
+          "B": "Planting native grasses is the only reliable way to restore a damaged marsh.",
+          "C": "Coastal engineers should judge every project only by the number of fish present.",
+          "D": "Roads near marshes should always be removed rather than modified.",
+          "E": "A restored marsh becomes permanent once vegetation spreads beyond planted plots."
+        },
+        "correct_choice": "A",
+        "explanation": "The passage contrasts acreage-based planting with restoring tidal flow, then emphasizes continued monitoring.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-002",
+        "question_type": "detail",
+        "prompt": "What did the engineers do before relying on new plantings?",
+        "choices": {
+          "A": "They counted every juvenile fish in the region.",
+          "B": "They mapped water movement, reopened channels, and replaced restrictive culverts.",
+          "C": "They built a road across the widest tidal channel.",
+          "D": "They removed all existing vegetation from the marsh.",
+          "E": "They waited for a major storm to reshape the site."
+        },
+        "correct_choice": "B",
+        "explanation": "The passage states that the team mapped water flow, reopened channels, and replaced two culverts.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-003",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "Any marsh with dense vegetation will provide the same ecological functions.",
+          "B": "Culverts affect plants but have no effect on aquatic animals.",
+          "C": "A simple acreage total can hide important differences in how well a marsh functions.",
+          "D": "Monitoring is unnecessary when native grasses spread naturally.",
+          "E": "Planting was responsible for every improvement described."
+        },
+        "correct_choice": "C",
+        "explanation": "The opening explains that abundant vegetation can coexist with failed water flow and habitat functions.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-004",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, attenuate most nearly means:",
+        "choices": {
+          "A": "measure precisely",
+          "B": "redirect completely",
+          "C": "increase suddenly",
+          "D": "reduce or weaken",
+          "E": "observe from a distance"
+        },
+        "correct_choice": "D",
+        "explanation": "The grass beds lessen the force of wave energy, so attenuate means reduce or weaken.",
+        "difficulty": "medium",
+        "vocab_word": "attenuate"
+      },
+      {
+        "id": "afoqt-rc-005",
+        "question_type": "purpose_structure",
+        "prompt": "The author primarily develops the passage by:",
+        "choices": {
+          "A": "listing several unrelated coastal projects",
+          "B": "arguing that all human intervention damages wetlands",
+          "C": "comparing fish populations in two untouched marshes",
+          "D": "presenting a theory without any practical example",
+          "E": "describing a limited measure of success and then showing a broader process-based approach"
+        },
+        "correct_choice": "E",
+        "explanation": "The passage begins with the limits of acres planted and then illustrates a broader restoration method.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p02",
+    "title": "Timekeeping at Sea",
+    "passage": "For early navigators, latitude was easier to estimate than longitude. The height of the sun or a known star could indicate how far north or south a ship had traveled, but determining east-west position required comparing local time with the time at a fixed reference point. Pendulum clocks performed poorly aboard rolling ships, where motion, humidity, and temperature altered their rate. Eighteenth-century marine chronometers addressed this problem with compact mechanisms designed to keep steady time during long voyages. A navigator could note local noon, compare it with the chronometer's reference time, and calculate longitude from the difference. Astronomers also promoted the lunar-distance method, which used the moon's position relative to other objects. That method required detailed tables and careful observations but did not depend on an expensive clock. The adoption of chronometers was therefore contingent on demonstrated reliability, affordable production, and crews trained to maintain them. Repeated sea trials mattered as much as workshop precision because a device useful on land could still fail under maritime conditions.",
+    "questions": [
+      {
+        "id": "afoqt-rc-006",
+        "question_type": "main_idea",
+        "prompt": "Which statement best summarizes the passage?",
+        "choices": {
+          "A": "Latitude and longitude were calculated by exactly the same observations.",
+          "B": "Reliable timekeeping helped solve longitude at sea, but adoption depended on practical performance and use.",
+          "C": "The lunar-distance method was abandoned because it required no instruments.",
+          "D": "Pendulum clocks became more accurate when ships rolled heavily.",
+          "E": "Marine chronometers were accepted immediately after being designed."
+        },
+        "correct_choice": "B",
+        "explanation": "The passage explains the longitude problem, the chronometer solution, and the practical conditions for adoption.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-007",
+        "question_type": "detail",
+        "prompt": "How could a chronometer help a navigator determine longitude?",
+        "choices": {
+          "A": "By measuring the ship's speed through the water",
+          "B": "By showing the height of the sun above the horizon",
+          "C": "By allowing local noon to be compared with the time at a reference point",
+          "D": "By predicting the moon's future position without tables",
+          "E": "By correcting the ship's compass during storms"
+        },
+        "correct_choice": "C",
+        "explanation": "The time difference between local noon and reference time could be converted into longitude.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-008",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the final sentence?",
+        "choices": {
+          "A": "Workshop testing was less precise than every test at sea.",
+          "B": "Navigators preferred devices that failed under maritime conditions.",
+          "C": "A clock that worked on land was certain to work on a ship.",
+          "D": "Laboratory precision alone could not establish that a chronometer was suitable for navigation.",
+          "E": "Sea trials were used only to train astronomers."
+        },
+        "correct_choice": "D",
+        "explanation": "The final sentence explicitly contrasts workshop precision with performance under real maritime conditions.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-009",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, contingent most nearly means:",
+        "choices": {
+          "A": "opposed",
+          "B": "hidden",
+          "C": "completed",
+          "D": "unrelated",
+          "E": "dependent"
+        },
+        "correct_choice": "E",
+        "explanation": "Chronometer adoption depended on reliability, price, and training.",
+        "difficulty": "medium",
+        "vocab_word": "contingent"
+      },
+      {
+        "id": "afoqt-rc-010",
+        "question_type": "purpose_structure",
+        "prompt": "Which description best matches the organization of the passage?",
+        "choices": {
+          "A": "It presents a navigation problem, explains two approaches, and discusses practical adoption.",
+          "B": "It gives instructions for repairing a pendulum clock.",
+          "C": "It argues that astronomical observations were never useful at sea.",
+          "D": "It lists famous navigators in chronological order.",
+          "E": "It compares the cost of ships built in different centuries."
+        },
+        "correct_choice": "A",
+        "explanation": "The passage moves from the longitude problem to chronometers and lunar distance, then to adoption conditions.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p03",
+    "title": "Compressing Satellite Data",
+    "passage": "Earth-observation satellites can collect more information than they can transmit during a brief pass over a ground station. Compression is therefore essential, but not every form of compression serves every mission. Lossless methods preserve each recorded value, yet often reduce file size only modestly. Lossy methods can shrink data much further by discarding information judged less important. That tradeoff becomes risky when analysts are searching for subtle flood boundaries, faint smoke, or small changes in vegetation. Some newer systems process images aboard the satellite and assign more transmission capacity to salient features. During a wildfire, for example, the system might preserve sharp detail near a changing fire line while compressing stable terrain more heavily. Such decisions can speed delivery to emergency teams, but the software was trained on past scenes and may handle an unfamiliar pattern poorly. Engineers therefore compare compressed products with selected raw samples and revise the model when errors appear. Compression is not merely a technical step; it determines which evidence reaches analysts in its clearest form.",
+    "questions": [
+      {
+        "id": "afoqt-rc-011",
+        "question_type": "main_idea",
+        "prompt": "Which statement best captures the main idea of the passage?",
+        "choices": {
+          "A": "Lossless compression always produces smaller files than lossy compression.",
+          "B": "Satellites should transmit only wildfire images.",
+          "C": "Satellite compression involves balancing limited transmission capacity against preservation of important evidence.",
+          "D": "Onboard software removes the need for analysts on the ground.",
+          "E": "Raw satellite data contains no information about vegetation."
+        },
+        "correct_choice": "C",
+        "explanation": "The passage focuses on the tradeoff between reducing data and preserving mission-relevant detail.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-012",
+        "question_type": "detail",
+        "prompt": "According to the passage, what might an onboard system do during a wildfire?",
+        "choices": {
+          "A": "Delete every image that contains stable terrain",
+          "B": "Wait until the satellite returns to the ground",
+          "C": "Convert all images to lossless files",
+          "D": "Preserve more detail near a changing fire line than over stable terrain",
+          "E": "Predict the exact cause of the fire"
+        },
+        "correct_choice": "D",
+        "explanation": "The passage gives the fire line as an example of a feature receiving more transmission capacity.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-013",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "A compression model will perform equally well on every possible scene.",
+          "B": "Lossy compression can never be useful in an emergency.",
+          "C": "Ground stations have unlimited time to receive satellite data.",
+          "D": "Raw samples are compared only to increase file size.",
+          "E": "A feature-prioritizing model requires continuing evaluation because unfamiliar scenes may expose weaknesses."
+        },
+        "correct_choice": "E",
+        "explanation": "The system can mishandle unfamiliar patterns, so engineers compare outputs with raw samples and revise it.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-014",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, salient most nearly means:",
+        "choices": {
+          "A": "especially important or noticeable",
+          "B": "permanently hidden",
+          "C": "randomly selected",
+          "D": "mathematically identical",
+          "E": "distant from the ground station"
+        },
+        "correct_choice": "A",
+        "explanation": "Salient features are the important features that receive more transmission capacity.",
+        "difficulty": "medium",
+        "vocab_word": "salient"
+      },
+      {
+        "id": "afoqt-rc-015",
+        "question_type": "purpose_structure",
+        "prompt": "The author's primary purpose is to:",
+        "choices": {
+          "A": "prove that all compression damages satellite instruments",
+          "B": "explain why data compression choices must be evaluated in relation to a mission",
+          "C": "describe how to launch an Earth-observation satellite",
+          "D": "argue that emergency teams should receive only raw data",
+          "E": "compare the orbits of several satellites"
+        },
+        "correct_choice": "B",
+        "explanation": "The passage explains multiple compression methods and why their consequences depend on what analysts need.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p04",
+    "title": "Signals in Wastewater",
+    "passage": "Wastewater surveillance estimates community health trends by testing sewage for biological markers. When people are infected with certain viruses, fragments of viral material may enter the sewer system even if those people never seek medical care. Regular sampling can therefore reveal that infection levels are rising before clinics report a comparable increase in patients. The method has limits. Heavy rain can dilute a sample, industrial discharge can interfere with laboratory measurements, and a treatment plant may receive waste from several communities with different population patterns. A signal also cannot identify which individual is infected. For these reasons, public-health teams treat wastewater results as one source of evidence rather than a complete diagnosis. They may corroborate an unusual signal with hospital admissions, clinical testing, or samples collected at additional sites. Used carefully, the method provides an early population-level warning while preserving more anonymity than a list of individual test results. Its value comes from combining broad coverage with cautious interpretation.",
+    "questions": [
+      {
+        "id": "afoqt-rc-016",
+        "question_type": "main_idea",
+        "prompt": "Which statement best expresses the main idea of the passage?",
+        "choices": {
+          "A": "Wastewater surveillance identifies every infected person by name.",
+          "B": "Clinical testing is unnecessary when a city has a sewer system.",
+          "C": "Rainfall makes all wastewater results useless.",
+          "D": "Wastewater surveillance can provide early community-level evidence, but its signals require cautious confirmation.",
+          "E": "Industrial discharge is the only factor that affects wastewater sampling."
+        },
+        "correct_choice": "D",
+        "explanation": "The passage presents the method's early-warning value and repeatedly qualifies how results should be interpreted.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-017",
+        "question_type": "detail",
+        "prompt": "Which factor does the passage identify as a possible source of sample distortion?",
+        "choices": {
+          "A": "The color of hospital walls",
+          "B": "The number of doctors in a clinic",
+          "C": "The age of individual patients",
+          "D": "The distance between two pharmacies",
+          "E": "Heavy rain that dilutes sewage"
+        },
+        "correct_choice": "E",
+        "explanation": "The passage specifically states that heavy rain can dilute a wastewater sample.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-018",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "Wastewater surveillance is better suited to detecting broad trends than diagnosing a particular person.",
+          "B": "A single unusual sample always proves that infections are increasing.",
+          "C": "Hospital data and wastewater data cannot be compared.",
+          "D": "Only people with symptoms contribute biological markers to sewage.",
+          "E": "Population patterns have no effect on treatment-plant results."
+        },
+        "correct_choice": "A",
+        "explanation": "The method provides population-level evidence and cannot identify a specific infected individual.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-019",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, corroborate most nearly means:",
+        "choices": {
+          "A": "conceal from the public",
+          "B": "support or confirm with additional evidence",
+          "C": "replace with a guess",
+          "D": "divide into smaller samples",
+          "E": "delay without explanation"
+        },
+        "correct_choice": "B",
+        "explanation": "Health teams use other data to support or confirm an unusual wastewater signal.",
+        "difficulty": "medium",
+        "vocab_word": "corroborate"
+      },
+      {
+        "id": "afoqt-rc-020",
+        "question_type": "purpose_structure",
+        "prompt": "The passage is primarily organized by:",
+        "choices": {
+          "A": "presenting two unrelated laboratory experiments",
+          "B": "listing diseases in order of severity",
+          "C": "explaining a method, identifying its limits, and describing how it is used responsibly",
+          "D": "arguing that anonymity should never matter in public health",
+          "E": "providing instructions for building a treatment plant"
+        },
+        "correct_choice": "C",
+        "explanation": "The passage introduces the method, discusses distortions and limits, then explains confirmation and appropriate use.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p05",
+    "title": "Obsidian and Ancient Trade",
+    "passage": "Obsidian, a volcanic glass, was valued in many ancient societies because it could be broken into extremely sharp edges. It is also useful to archaeologists because deposits from different volcanic sources often have distinct chemical signatures. By comparing the composition of an obsidian tool with known quarry samples, researchers can estimate where the raw material originated. These matches provide empirical evidence that distant regions were connected, but they do not by themselves reveal how an object traveled. A tool found hundreds of miles from its source might have been carried by one traveler, exchanged through several communities, or moved after the society that first shaped it had disappeared. Archaeologists therefore study the tool's age, location, manufacturing style, and surrounding materials before proposing a trade route. When obsidian from one source appears repeatedly at many sites during the same period, a sustained exchange network becomes more plausible. A single isolated object supports a more limited conclusion: contact was possible, but the form and frequency of that contact remain uncertain.",
+    "questions": [
+      {
+        "id": "afoqt-rc-021",
+        "question_type": "main_idea",
+        "prompt": "Which statement best summarizes the passage?",
+        "choices": {
+          "A": "Every obsidian tool was exchanged directly between two distant villages.",
+          "B": "Chemical analysis can determine the exact name of an ancient traveler.",
+          "C": "Obsidian was valued only because it was visually attractive.",
+          "D": "An isolated artifact proves that a permanent trade network existed.",
+          "E": "Obsidian sourcing can reveal ancient connections, but broader context is needed to explain how exchange occurred."
+        },
+        "correct_choice": "E",
+        "explanation": "The passage explains what chemical sourcing establishes and why contextual evidence is needed for stronger trade claims.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-022",
+        "question_type": "detail",
+        "prompt": "Why is obsidian especially useful for tracing the origin of an artifact?",
+        "choices": {
+          "A": "Different volcanic deposits often have distinct chemical signatures.",
+          "B": "Every obsidian quarry contains tools with written labels.",
+          "C": "Obsidian changes color each time it is exchanged.",
+          "D": "Ancient travelers recorded every route on the glass.",
+          "E": "Obsidian can be found only at coastal sites."
+        },
+        "correct_choice": "A",
+        "explanation": "The passage states that the chemical signature of a source can be compared with an artifact.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-023",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "A chemical match is useless unless the artifact is complete.",
+          "B": "Repeated finds across several contemporary sites support a stronger network claim than one isolated find.",
+          "C": "Manufacturing style can identify a quarry without chemical analysis.",
+          "D": "All ancient exchange networks moved goods in a single step.",
+          "E": "An artifact's age has no relevance to a proposed route."
+        },
+        "correct_choice": "B",
+        "explanation": "The passage says repeated contemporary distribution makes sustained exchange more plausible than a single object does.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-024",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, empirical most nearly means:",
+        "choices": {
+          "A": "based entirely on legend",
+          "B": "impossible to examine",
+          "C": "based on observation or evidence",
+          "D": "written in an ancient language",
+          "E": "valuable mainly for decoration"
+        },
+        "correct_choice": "C",
+        "explanation": "The chemical matches are observable evidence of a connection, so empirical means evidence-based.",
+        "difficulty": "medium",
+        "vocab_word": "empirical"
+      },
+      {
+        "id": "afoqt-rc-025",
+        "question_type": "purpose_structure",
+        "prompt": "The author mentions several ways an object might travel in order to:",
+        "choices": {
+          "A": "show that chemical testing is inaccurate",
+          "B": "prove that ancient travelers avoided trade",
+          "C": "explain why obsidian could not be made into tools",
+          "D": "illustrate why a source match alone cannot establish a specific route",
+          "E": "argue that all isolated artifacts should be discarded"
+        },
+        "correct_choice": "D",
+        "explanation": "The alternatives demonstrate that origin and destination do not uniquely reveal the path between them.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p06",
+    "title": "The Role of Prescribed Fire",
+    "passage": "For much of the twentieth century, many land agencies attempted to suppress nearly every wildfire as quickly as possible. In some forests, that policy allowed fallen branches and dense undergrowth to accumulate. When fire eventually arrived under hot, dry, windy conditions, the abundant fuel could support an unusually severe blaze. Prescribed burning is one tool used to address this problem. Crews intentionally set low-intensity fires when temperature, wind, and moisture fall within a carefully selected range. The burns can remove some surface fuel, return nutrients to the soil, and create a patchwork of habitats. They also carry risks. Smoke may affect nearby communities, an unexpected wind shift can complicate control, and repeated burning is not appropriate for every ecosystem. Agencies therefore prepare containment lines, coordinate with weather forecasters, and cancel operations when conditions move outside the plan. Prescribed fire can mitigate the severity of some future wildfires, but it cannot eliminate fire risk or substitute for broader decisions about development, evacuation, and forest management.",
+    "questions": [
+      {
+        "id": "afoqt-rc-026",
+        "question_type": "main_idea",
+        "prompt": "Which statement best expresses the main idea of the passage?",
+        "choices": {
+          "A": "Prescribed fire can reduce hazardous fuel under controlled conditions, but it has limits and risks.",
+          "B": "Every wildfire should be allowed to burn without intervention.",
+          "C": "Smoke is the only risk associated with prescribed fire.",
+          "D": "Prescribed burning is appropriate in every ecosystem and every season.",
+          "E": "Forest management no longer requires evacuation planning."
+        },
+        "correct_choice": "A",
+        "explanation": "The passage explains the benefit of fuel reduction while emphasizing planning, risk, and limited scope.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-027",
+        "question_type": "detail",
+        "prompt": "Under what conditions do crews set prescribed fires?",
+        "choices": {
+          "A": "Whenever a community requests smoke",
+          "B": "When weather and fuel conditions fall within a selected operational range",
+          "C": "Only during the hottest and driest weather",
+          "D": "Immediately after every unexpected wind shift",
+          "E": "Without consulting weather forecasts"
+        },
+        "correct_choice": "B",
+        "explanation": "The passage states that temperature, wind, and moisture must remain within a carefully selected range.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-028",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "A successful prescribed burn guarantees that no future fire will occur.",
+          "B": "The same burn plan can be used without change in every forest.",
+          "C": "The decision to burn depends on both ecological suitability and current operating conditions.",
+          "D": "Fuel accumulation is caused only by prescribed fire.",
+          "E": "Development and evacuation decisions are unrelated to wildfire risk."
+        },
+        "correct_choice": "C",
+        "explanation": "The passage notes that burning is not suitable everywhere and that operations are canceled when conditions change.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-029",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, mitigate most nearly means:",
+        "choices": {
+          "A": "predict exactly",
+          "B": "cause deliberately",
+          "C": "measure after the fact",
+          "D": "make less severe",
+          "E": "ignore completely"
+        },
+        "correct_choice": "D",
+        "explanation": "Prescribed fire can lessen the severity of a later wildfire, so mitigate means make less severe.",
+        "difficulty": "medium",
+        "vocab_word": "mitigate"
+      },
+      {
+        "id": "afoqt-rc-030",
+        "question_type": "purpose_structure",
+        "prompt": "Which description best characterizes the author's approach?",
+        "choices": {
+          "A": "The author praises prescribed fire without mentioning drawbacks.",
+          "B": "The author argues that past fire policy had no consequences.",
+          "C": "The author provides a step-by-step ignition manual.",
+          "D": "The author compares prescribed fire with rainfall prediction.",
+          "E": "The author explains the rationale, benefits, controls, and limitations of prescribed fire."
+        },
+        "correct_choice": "E",
+        "explanation": "The passage gives a balanced explanation rather than a purely supportive or purely critical argument.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p07",
+    "title": "Testing Memory by Retrieval",
+    "passage": "Students often judge learning by how familiar material feels during review. Repeated reading can increase that familiarity, yet it may not reveal whether the information can be produced later without the page present. Retrieval practice tests that ability directly. In one classroom comparison, students either reread a short lesson several times or answered low-stakes questions about it and then received corrective feedback. Both groups performed similarly on a quiz given immediately. A week later, however, the retrieval group remembered more of the lesson. The result does not mean that every difficult quiz improves learning. Questions far beyond a student's current knowledge can become guessing exercises, and practice without feedback may preserve an error. Conditions conducive to learning include manageable challenge, correction, and repeated opportunities separated over time. Rereading also remains useful when a learner first encounters complex material. The practical lesson is not to eliminate review, but to include occasions when the learner must reconstruct an answer rather than merely recognize familiar words.",
+    "questions": [
+      {
+        "id": "afoqt-rc-031",
+        "question_type": "main_idea",
+        "prompt": "Which statement best summarizes the passage?",
+        "choices": {
+          "A": "Rereading should be eliminated from every course.",
+          "B": "Retrieval practice can strengthen later memory when it includes appropriate challenge and feedback.",
+          "C": "Immediate quizzes always reveal which group will remember more later.",
+          "D": "Difficult questions improve learning even when students only guess.",
+          "E": "Familiarity during review is the best possible measure of learning."
+        },
+        "correct_choice": "B",
+        "explanation": "The passage supports retrieval while qualifying the conditions that make it useful.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-032",
+        "question_type": "detail",
+        "prompt": "How did the two classroom groups perform on the immediate quiz?",
+        "choices": {
+          "A": "The rereading group remembered nothing.",
+          "B": "The retrieval group scored far lower.",
+          "C": "The two groups performed similarly.",
+          "D": "Only the retrieval group took the quiz.",
+          "E": "Both groups refused corrective feedback."
+        },
+        "correct_choice": "C",
+        "explanation": "The passage explicitly says the groups performed similarly immediately, then differed one week later.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-033",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "A student's feeling of familiarity always understates what can be recalled independently.",
+          "B": "Corrective feedback prevents all future errors.",
+          "C": "Complex material should never be reread.",
+          "D": "An immediate performance measure may not predict delayed retention.",
+          "E": "Retrieval practice works only in science courses."
+        },
+        "correct_choice": "D",
+        "explanation": "The groups were similar immediately but differed after a week, so immediate performance did not reveal delayed retention.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-034",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, conducive most nearly means:",
+        "choices": {
+          "A": "harmful to",
+          "B": "unrelated to",
+          "C": "identical to",
+          "D": "dependent on luck",
+          "E": "helpful or favorable to"
+        },
+        "correct_choice": "E",
+        "explanation": "The listed conditions help learning occur, so conducive means helpful or favorable to.",
+        "difficulty": "medium",
+        "vocab_word": "conducive"
+      },
+      {
+        "id": "afoqt-rc-035",
+        "question_type": "purpose_structure",
+        "prompt": "The passage primarily uses the classroom comparison to:",
+        "choices": {
+          "A": "contrast immediate familiarity with longer-term retrieval and then qualify the result",
+          "B": "prove that quizzes should determine every course grade",
+          "C": "show that feedback has no role in learning",
+          "D": "argue that students should study only once",
+          "E": "describe how to write a textbook"
+        },
+        "correct_choice": "A",
+        "explanation": "The comparison illustrates delayed retrieval benefits, followed by limits and appropriate conditions.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p08",
+    "title": "Reducing Urban Heat",
+    "passage": "Cities are often warmer than nearby rural areas because roofs, pavement, and other dark surfaces absorb solar energy during the day and release it slowly after sunset. Sparse vegetation compounds the effect by reducing shade and evaporation. No single intervention works equally well in every neighborhood. Reflective roofing can lower a building's cooling demand, but glare, winter heating needs, and roof condition affect the result. Trees provide shade and other benefits, yet they require time, soil space, and water. In a dense commercial district, a city might combine reflective roofs with shaded transit stops; in a residential area, expanding tree canopy may offer greater value. Officials also need street-level temperature measurements because a citywide average can conceal blocks where exposure is most severe. Pilot projects allow planners to compare costs and local effects before expanding a program. The goal is to ameliorate dangerous heat, not to assume that one visible project has solved the entire problem.",
+    "questions": [
+      {
+        "id": "afoqt-rc-036",
+        "question_type": "main_idea",
+        "prompt": "Which statement best expresses the main idea of the passage?",
+        "choices": {
+          "A": "Every neighborhood should use the same heat-reduction project.",
+          "B": "Reflective roofs eliminate the need for trees and shade.",
+          "C": "Urban heat responses should combine local evidence with interventions suited to neighborhood conditions.",
+          "D": "Rural areas are always warmer than cities after sunset.",
+          "E": "Citywide averages identify every block with equal precision."
+        },
+        "correct_choice": "C",
+        "explanation": "The passage emphasizes varied local conditions, multiple interventions, measurements, and pilot testing.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-037",
+        "question_type": "detail",
+        "prompt": "Why can sparse vegetation increase urban heat?",
+        "choices": {
+          "A": "It makes roofs more reflective.",
+          "B": "It increases winter heating efficiency.",
+          "C": "It prevents all street-level measurement.",
+          "D": "It reduces shade and evaporation.",
+          "E": "It causes pavement to release energy before sunset."
+        },
+        "correct_choice": "D",
+        "explanation": "The passage directly links sparse vegetation with less shade and evaporation.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-038",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "A successful pilot guarantees equal results in every district.",
+          "B": "Tree planting produces immediate full shade.",
+          "C": "Winter heating needs never affect roofing decisions.",
+          "D": "A citywide temperature average is more useful than local measurements in every case.",
+          "E": "A program that works in one district may need modification before being used elsewhere."
+        },
+        "correct_choice": "E",
+        "explanation": "The passage repeatedly notes neighborhood differences and recommends pilots before expansion.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-039",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, ameliorate most nearly means:",
+        "choices": {
+          "A": "improve or make less severe",
+          "B": "measure from above",
+          "C": "describe without changing",
+          "D": "spread evenly",
+          "E": "replace with a building"
+        },
+        "correct_choice": "A",
+        "explanation": "The goal is to reduce the danger and severity of urban heat.",
+        "difficulty": "medium",
+        "vocab_word": "ameliorate"
+      },
+      {
+        "id": "afoqt-rc-040",
+        "question_type": "purpose_structure",
+        "prompt": "The author's primary purpose is to:",
+        "choices": {
+          "A": "promote one product as a universal solution",
+          "B": "explain the causes of urban heat and the need for locally evaluated responses",
+          "C": "argue against collecting street-level data",
+          "D": "compare the populations of cities and rural towns",
+          "E": "provide instructions for repairing a roof"
+        },
+        "correct_choice": "B",
+        "explanation": "The passage connects causes of urban heat with the tradeoffs and evaluation of several responses.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p09",
+    "title": "Redundancy in Logistics",
+    "passage": "A supply system optimized only for average speed may perform poorly during disruption. If every shipment depends on one warehouse, one supplier, and one route, normal operations can be efficient, but a single failure can halt the entire chain. Redundancy offers alternatives: a second qualified supplier, reserve stock near critical users, or a route that avoids the same bridge as the primary route. These options are not free. Extra inventory requires storage, additional suppliers require oversight, and backup routes may be slower. The prudent approach is therefore not to duplicate everything. Planners identify components whose absence would stop operations, estimate how long replacements take, and compare the cost of protection with the consequence of delay. They also test assumptions through exercises rather than waiting for a real emergency. A resilient logistics plan may look slightly less efficient on an ordinary day because some capacity remains unused. That apparent inefficiency is the price of preserving essential movement when ordinary conditions no longer apply.",
+    "questions": [
+      {
+        "id": "afoqt-rc-041",
+        "question_type": "main_idea",
+        "prompt": "Which statement best expresses the main idea of the passage?",
+        "choices": {
+          "A": "The fastest normal route is always the most reliable plan.",
+          "B": "Every supply item should be duplicated regardless of cost.",
+          "C": "Unused capacity proves that a logistics system is poorly designed.",
+          "D": "Selective redundancy can protect critical logistics functions when its cost is weighed against disruption risk.",
+          "E": "Backup suppliers eliminate the need for exercises."
+        },
+        "correct_choice": "D",
+        "explanation": "The passage argues for targeted backup capacity based on criticality, delay, cost, and consequence.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-042",
+        "question_type": "detail",
+        "prompt": "Which example of redundancy is given in the passage?",
+        "choices": {
+          "A": "Removing all reserve stock from critical users",
+          "B": "Using only suppliers located near one another",
+          "C": "Sending every shipment across the same bridge",
+          "D": "Eliminating oversight of additional suppliers",
+          "E": "Maintaining a backup route that does not depend on the primary route's bridge"
+        },
+        "correct_choice": "E",
+        "explanation": "The passage gives an alternate route avoiding the same bridge as an example of redundancy.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-043",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "The value of unused backup capacity becomes clearest when normal assumptions fail.",
+          "B": "Reserve inventory always costs less than a delayed shipment.",
+          "C": "A supply chain with one route cannot be fast during normal operations.",
+          "D": "Exercises guarantee that every emergency will unfold as predicted.",
+          "E": "Critical and noncritical components should receive identical protection."
+        },
+        "correct_choice": "A",
+        "explanation": "The final sentences explain that apparently unused capacity preserves movement during disruption.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-044",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, prudent most nearly means:",
+        "choices": {
+          "A": "rapid but careless",
+          "B": "wise and careful",
+          "C": "secret and unauthorized",
+          "D": "temporary and accidental",
+          "E": "expensive and unnecessary"
+        },
+        "correct_choice": "B",
+        "explanation": "The prudent approach carefully balances which backups are worth their cost.",
+        "difficulty": "medium",
+        "vocab_word": "prudent"
+      },
+      {
+        "id": "afoqt-rc-045",
+        "question_type": "purpose_structure",
+        "prompt": "The passage develops its argument primarily by:",
+        "choices": {
+          "A": "describing an emergency without discussing planning",
+          "B": "claiming that efficiency has no value",
+          "C": "contrasting normal efficiency with disruption risk, then describing selective safeguards",
+          "D": "listing warehouse locations in chronological order",
+          "E": "arguing that supply systems should avoid all unused capacity"
+        },
+        "correct_choice": "C",
+        "explanation": "The passage first identifies fragility, then weighs backup options and explains selective protection.",
+        "difficulty": "medium"
+      }
+    ]
+  },
+  {
+    "passage_id": "afoqt-rc-p10",
+    "title": "Solid Electrolytes in Batteries",
+    "passage": "Most rechargeable batteries move ions through a liquid electrolyte between two electrodes. The liquid conducts ions effectively, but some formulations are flammable and require protective packaging. Solid-state batteries replace that liquid with a solid material. In principle, the change could improve safety and permit designs that store more energy in the same space. The central difficulty lies at the boundaries where solid materials touch. Tiny gaps can increase resistance, repeated charging can damage the interface, and laboratory cells sometimes rely on pressure that would be difficult to maintain in a commercial product. Manufacturing adds another challenge: a thin layer that performs well in a small test cell may develop costly defects when produced over a large area. Researchers are exploring several ceramics, polymers, and composite materials rather than assuming one substance will solve every problem. A solid-state design becomes viable only when performance, durability, manufacturing yield, and cost work together. Promising laboratory results are important, but they are the beginning of that evaluation rather than its end.",
+    "questions": [
+      {
+        "id": "afoqt-rc-046",
+        "question_type": "main_idea",
+        "prompt": "Which statement best expresses the main idea of the passage?",
+        "choices": {
+          "A": "Liquid electrolytes cannot conduct ions effectively.",
+          "B": "Every solid material performs identically in a battery.",
+          "C": "Laboratory pressure is easy to maintain in all commercial products.",
+          "D": "Solid-state batteries are already inexpensive to manufacture without defects.",
+          "E": "Solid electrolytes offer potential benefits, but practical success depends on solving interface and manufacturing problems."
+        },
+        "correct_choice": "E",
+        "explanation": "The passage balances possible safety and energy benefits against unresolved practical constraints.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "afoqt-rc-047",
+        "question_type": "detail",
+        "prompt": "What problem can occur where solid battery materials touch?",
+        "choices": {
+          "A": "Tiny gaps can increase resistance.",
+          "B": "The materials always become liquid.",
+          "C": "The battery immediately doubles in size.",
+          "D": "Ions stop existing inside the cell.",
+          "E": "Protective packaging becomes the only component."
+        },
+        "correct_choice": "A",
+        "explanation": "The passage specifically identifies gaps at solid interfaces as a source of increased resistance.",
+        "difficulty": "easy"
+      },
+      {
+        "id": "afoqt-rc-048",
+        "question_type": "inference",
+        "prompt": "Which inference is best supported by the passage?",
+        "choices": {
+          "A": "A successful small cell guarantees inexpensive mass production.",
+          "B": "Battery development must evaluate manufacturability as well as laboratory performance.",
+          "C": "Researchers have already identified one material that solves every problem.",
+          "D": "Commercial products can depend on unlimited external pressure.",
+          "E": "Durability has no effect on whether a design can be used."
+        },
+        "correct_choice": "B",
+        "explanation": "The passage distinguishes small-cell performance from yield, scale, cost, and durability in production.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "afoqt-rc-049",
+        "question_type": "vocabulary_in_context",
+        "prompt": "As used in the passage, viable most nearly means:",
+        "choices": {
+          "A": "flammable",
+          "B": "experimental only",
+          "C": "workable or capable of succeeding",
+          "D": "made entirely from liquid",
+          "E": "free from all cost"
+        },
+        "correct_choice": "C",
+        "explanation": "A viable battery design is one that can work successfully across performance, durability, production, and cost.",
+        "difficulty": "medium",
+        "vocab_word": "viable"
+      },
+      {
+        "id": "afoqt-rc-050",
+        "question_type": "purpose_structure",
+        "prompt": "The final sentence serves primarily to:",
+        "choices": {
+          "A": "dismiss laboratory research as useless",
+          "B": "claim that commercial production should begin immediately",
+          "C": "identify liquid electrolytes as the only safe option",
+          "D": "place promising test results within a longer process of practical evaluation",
+          "E": "show that manufacturing cost has already been eliminated"
+        },
+        "correct_choice": "D",
+        "explanation": "The final sentence acknowledges laboratory progress while emphasizing that broader evaluation must follow.",
+        "difficulty": "medium"
+      }
+    ]
+  }
+]
