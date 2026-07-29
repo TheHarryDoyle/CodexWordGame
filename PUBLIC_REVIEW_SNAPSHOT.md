@@ -2,30 +2,24 @@
 
 Prepared: 2026-07-27
 
-Base private commit: `c3d0ec6680956bb227d7ffc64f8da9dcaefe9087`
+## Context and AI Assistance
 
-## What This Copy Is
+Codex Study Hub is a personally deployed study system that I design and operate for my own learning workflow. I set the goals, study rules, and deployment requirements and evaluate the system in regular use; AI-assisted coding tools were used during implementation, testing, documentation, and iterative review. AI assistance was also used to audit and sanitize this public snapshot and to create the linked sanitized development history.
 
-This is a temporary, sanitized review copy of Codex Study Hub. It is designed to show the application's architecture, original study content, persistence model, tests, and user experience without publishing local runtime state or restricted question material.
+The public repository began as a sanitized snapshot and keeps a deliberately short, publication-only history. The private working history includes deployment-specific documentation, local configuration context, and private runtime references, so this public copy uses a reviewed snapshot rather than replaying that history. It preserves the application's architecture, source, tests, original and synthesized practice, persistence design, custom learning workflow, and functional intent.
 
-## What Was Omitted
+The project can run after its dependencies are installed. Optional integrations require the reader's own credentials, environment configuration, and compatible local services; it is not a turnkey copy of my personal deployment.
 
-- commercial GRE and certification question banks
-- source-locked sample banks, derived images, provenance reports, and importer/build scripts for those sources
-- internal agent handoff instructions
+## Preserved Development History
 
-The optional routes were not allowed to become startup hazards. Their loaders tolerate absent local files, their APIs identify the content as unavailable, and their browser views explain the public-snapshot boundary.
+[`DEVELOPMENT_HISTORY.md`](DEVELOPMENT_HISTORY.md) renders all 166 commits reachable from the real branch heads with their dates, public-safe subjects, and actual parent relationships. It shows the June 26 branch fan-out and six real merges, the line incorporated without a dedicated merge commit, the unmerged rescue checkpoint, and the later six-commit provider branch whose GitHub PR merge was only synthetic. Hashes, author metadata, emails, and private deployment details are omitted.
 
-## What Was Not Touched
+## Publication Boundary
 
-The private checkout, live Hub, GitHub repository visibility, runtime progress, and activity database were not modified while producing this working tree.
+The snapshot retains the original and synthesized questions included here and the custom learning, scoring, review, reading, planning, and persistence workflows around them. Optional local content is not required for startup; its loaders and browser routes handle an unconfigured installation explicitly.
 
-## Reversibility
+Real progress, SQLite databases and sidecars, environment files, OAuth tokens, browser profiles, caches, audio, and recovery folders remain private. `data/progress.example.json` is an empty synthetic schema example and is safe to publish.
 
-The original state is recoverable from the base commit above. This snapshot should be published as its own review branch or repository; it should not replace the private working installation or be pulled onto the Hub.
-
-## Runtime Data Rule
-
-Real progress, SQLite databases and sidecars, environment files, OAuth tokens, browser profiles, caches, audio, and recovery folders must remain untracked. `data/progress.example.json` is an empty synthetic schema example and is safe to publish.
+The complete personal repository remains preserved privately. This public snapshot is not the deployment remote used by the live Study Hub.
 
 Copyright (c) 2026 Harrison Doyle. All rights reserved.

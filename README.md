@@ -2,7 +2,7 @@
 
 Codex Study Hub combines a Pygame vocabulary game with a local web application for vocabulary, math, reading, AFOQT-style practice, daily planning, and optional personal integrations.
 
-This repository is a public review snapshot. See [`PUBLIC_REVIEW_SNAPSHOT.md`](PUBLIC_REVIEW_SNAPSHOT.md) for the exact publication boundary.
+> **Public admissions-review snapshot.** Codex Study Hub is a personally deployed study system I design and operate with AI-assisted coding tools. AI assistance was also used to audit and sanitize this copy. The source, tests, custom learning workflow, and functional intent are retained; personal runtime state and deployment-specific material remain private. See the [sanitized rendering of all 166 commits preserved behind the real private branch heads](DEVELOPMENT_HISTORY.md) and the [publication boundary](PUBLIC_REVIEW_SNAPSHOT.md).
 
 ## Install
 
@@ -44,9 +44,9 @@ The server prints its local URL. Runtime data is local by default and is not com
 - Daily planning, shared activity summaries, reading workspace, and optional health integrations
 - Tests for persistence, scoring, content structure, APIs, and the browser-side Rosetta session controller
 
-## Deliberately Omitted Content
+## Public Snapshot Scope
 
-Commercial GRE/certification question banks and source-locked sample material are not published in this snapshot. Their routes remain as compatibility surfaces and return explicit empty/unavailable payloads. The application therefore starts cleanly without those local files and the browser shows an unavailable notice rather than a broken practice screen.
+The public snapshot retains the original and synthesized questions listed above and the custom learning workflow around them. Optional local-content routes remain compatible with user-supplied material and do not prevent the application from starting when that material is not configured.
 
 No operational progress database, personal progress file, OAuth token, browser profile, reading audio cache, recovery directory, or environment file belongs in Git. The committed `data/progress.example.json` is a synthetic empty example.
 

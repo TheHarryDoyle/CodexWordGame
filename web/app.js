@@ -648,7 +648,7 @@ async function renderGreHub() {
     <header class="module-heading">
       <div class="eyebrow">GRE Practice</div>
       <h1>GRE Practice</h1>
-      <p>The application supports optional local GRE practice banks. Those banks are intentionally omitted from this public review snapshot.</p>
+      <p>The application supports optional locally configured GRE practice while preserving the same custom study workflow.</p>
     </header>
     <section class="stats-overview" aria-label="GRE foundation progress">
       ${metricCard("Verbal bank", verbal.question_count || 0, `${verbal.diagnostics?.attempts || 0} attempts`)}
@@ -657,8 +657,8 @@ async function renderGreHub() {
       ${metricCard("Quant accuracy", `${quant.diagnostics?.accuracy || 0}%`, `${quant.diagnostics?.encountered || 0} encountered`)}
     </section>
     <section class="afoqt-format-note">
-      <div><div class="eyebrow">Public snapshot boundary</div><h2>Practice-bank content not included</h2></div>
-      <p>The routes remain visible so reviewers can understand the application structure, but no proprietary question or prompt content is published here.</p>
+      <div><div class="eyebrow">Optional local content</div><h2>Ready for local configuration</h2></div>
+      <p>The routes remain visible so reviewers can understand the application structure and connect their own locally prepared content.</p>
       <a class="text-command" href="https://www.ets.org/gre/test-takers/general-test/prepare/content/verbal-reasoning.html" target="_blank" rel="noreferrer">Official ETS Verbal overview</a>
     </section>
     <section class="module-grid afoqt-topic-grid" aria-label="GRE sections">
@@ -668,8 +668,8 @@ async function renderGreHub() {
       <article class="module-card">
         <span class="module-status">Pending audit</span>
         <h2>Reading and Sentence Equivalence</h2>
-        <p>No public question bank is bundled for these formats.</p>
-        <strong>Awaiting defensible source material</strong>
+        <p>Additional locally configured formats can use the same study workflow.</p>
+        <strong>Ready for local configuration</strong>
       </article>
     </section>
   `, true);
@@ -687,7 +687,7 @@ async function renderCertificationsHub() {
     <header class="module-heading">
       <div class="eyebrow">Imported Local Banks</div>
       <h1>Certification Practice</h1>
-      <p>The application supports optional local certification banks without mixing those results into vocabulary or math accuracy. The banks are omitted from this public snapshot.</p>
+      <p>The application supports optional locally configured certification practice without mixing those results into vocabulary or math accuracy.</p>
     </header>
     <section class="stats-overview" aria-label="Certification progress">
       ${metricCard("Question banks", totalQuestions, `${sections.length} sections active`)}
@@ -698,7 +698,7 @@ async function renderCertificationsHub() {
     <section class="module-grid afoqt-topic-grid" aria-label="Certification sections">
       ${sections.map((section) => renderImportedSectionCard(section, section.route, section.warning)).join("")}
     </section>
-    <p class="afoqt-practice-notice">No proprietary certification questions are included in this public review snapshot.</p>
+    <p class="afoqt-practice-notice">This public snapshot retains the custom learning workflow and its synthesized practice content.</p>
   `, true);
 }
 
@@ -1403,8 +1403,8 @@ function renderGreWritingPrompt() {
         <p>${escapeHtml(greWritingData?.unavailable_reason || "Optional local prompts are not included in this public snapshot.")}</p>
       </header>
       <section class="afoqt-format-note">
-        <div><div class="eyebrow">Public snapshot</div><h2>Prompt bank not included</h2></div>
-        <p>The timer and drafting workflow remain in the code, but no proprietary prompts are published.</p>
+        <div><div class="eyebrow">Optional local prompts</div><h2>Ready for local configuration</h2></div>
+        <p>The timer and drafting workflow remain available for prompts supplied in local configuration.</p>
       </section>
       <a class="text-command" href="/gre">Back to GRE</a>
     `, true);

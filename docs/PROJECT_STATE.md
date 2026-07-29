@@ -17,13 +17,11 @@ Included:
 - original Reading Comprehension content
 - original math and root-practice content
 
-Not included:
+The public snapshot retains the original and synthesized questions listed above and the custom learning workflow around them. Optional local content can be supplied separately and is not required for startup.
 
-- commercial GRE or certification question banks
-- source-locked sample banks, derived assets, or source provenance
-- live progress, activity databases, tokens, browser profiles, caches, or recovery folders
+Live progress, activity databases, tokens, browser profiles, caches, and recovery folders remain outside the public repository.
 
-Optional-bank routes remain present. Missing content produces an explicit unavailable payload and an explanatory browser view.
+Optional practice routes remain present. When local content is not configured, their APIs return an explicit empty payload and the browser explains how to configure them.
 
 ## Runtime And Persistence
 
@@ -32,9 +30,9 @@ The default runtime files are `data/progress.json` and `data/study_hub.db`. Both
 The public snapshot must remain usable without private content:
 
 1. Python modules compile.
-2. `web_app.py` imports with omitted banks absent.
+2. `web_app.py` imports without optional local content.
 3. Original AFOQT-style banks retain their validation rules.
-4. Optional-bank APIs return empty/unavailable payloads.
+4. Optional practice APIs return explicit empty payloads when local content is not configured.
 5. Browser routes display a deliberate public-snapshot notice.
 
 ## Active Included Practice
@@ -46,4 +44,4 @@ The public snapshot must remain usable without private content:
 
 ## Publication Baseline
 
-The snapshot was derived from private commit `c3d0ec6680956bb227d7ffc64f8da9dcaefe9087`. The private checkout and live Hub were not modified while preparing it.
+This reviewed snapshot was derived from the preserved private project history. Preparing it did not modify the private checkout or live deployment.

@@ -113,8 +113,7 @@ with (ROOT / "data" / "vocab.json").open("r", encoding="utf-8") as vocab_file:
 # stem left, stem right, answer left, answer right, relationship,
 # explanation, difficulty.
 #
-# The pairs are original practice material. They do not reproduce operational
-# AFOQT questions or a commercial test-prep bank.
+# The pairs are original synthesized practice material.
 SOURCES = [
     ("LACONIC", "CONCISE", "PRUDENT", "JUDICIOUS", "synonym", "Laconic means concise; prudent likewise means judicious.", "advanced"),
     ("FURTIVE", "STEALTHY", "ARDUOUS", "DIFFICULT", "synonym", "Furtive means stealthy; arduous likewise means difficult.", "advanced"),
