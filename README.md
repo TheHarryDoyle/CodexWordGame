@@ -150,13 +150,268 @@ The next useful profiling step is a temporary-database benchmark that records co
 This public-safe graph includes every commit reachable from the preserved real branch heads. Hashes and author metadata are intentionally omitted.
 
 ```text
-* 2026-07-22 | Record Hub CodeChef collector acceptance (codex/daily-provider-autofill)
+* 2026-10-16 | Handoff from the performance session at 99% weekly usage (main)
+* 2026-10-16 | Split the research skill into a cloud reader skill and a local author skill; per-course reader run list
+* 2026-10-16 | cs-extensions: stage B paste, author Data Structures from the reviewed cloud notes only
+* 2026-10-16 | Course research skill: two-stage mode, cloud reader then local author, after the cloud Gemini Data Structures run checked out
+* 2026-10-16 | Course research skill v2: notes are written by note_item.py against a fresh page load, with a hash ledger the gate checks
+* 2026-10-16 | Course research skill: one repeatable procedure replacing the one-off prompts
+* 2026-10-16 | verify_browsing: per-item check, each stated open time in NOTES-*.md needs a page load of that item within ten minutes
+* 2026-10-16 | Drop the GRE & AFOQT tab: both tests live on the Certs chooser; /exams opens Certs
+* 2026-10-16 | cs-extensions: per-module loop with notes-before-moving-on, replacing the course-at-a-time instruction
+* 2026-10-16 | verify_browsing: distinguish home-only from unvisited, check claimed item ids against visited item pages, flag spray pacing
+* 2026-10-16 | cs-extensions: re-grounding prompt for the twelve unbrowsed courses
+* 2026-10-16 | cs-extensions: verify_browsing.py checks claimed inspections against Chrome history; assignment gains the browsing gate
+* 2026-10-16 | Assignment: "blocked" means tried and failed; an "Unable to gather" list for the human to collect by hand
+* 2026-10-16 | Retain the original legacy baseline and the Argon trial tree's manifest copies
+* 2026-10-16 | Legacy baseline: narrow revision for BUILD-HANDOFF.md, original retained; Audit God's three tidy-ups
+* 2026-10-16 | Research trials: Argon module 1 versus Gemini Flash module 2 comparison; fold the five trial rules into the assignment
+* 2026-10-16 | Move the Gemini module-2 trial tree to outputs/cs-trial-gemini-m2 so the validator's root derivation works
+* 2026-10-16 | cs-extensions: package metrics script, --root for trial trees, and the module-2 A/B assignment
+* 2026-10-16 | cs-extensions: wrapper to run the math research validator on the CS tree
+* 2026-10-15 | Grok research: job manifest for thirteen CS, ML and finance groups and the assignment text
+* 2026-10-15 | Grok plan: confirmed order, finance before GPU and FPGA
+* 2026-10-15 | Grok plan: RL, Market Microstructure and Software Design enrolled; DeepLearning.AI specializations are paid, declined
+* 2026-10-15 | Grok plan: Coursera access verified in the user's account; ML/DL/RL and microstructure sources found
+* 2026-10-15 | Replace the Grok Coursera brief with a research plan grounded in the learner's needs
+* 2026-10-15 | Add the Grok Coursera research brief
+* 2026-10-15 | Handoff: Codex-to-Claude doorbell proven by computer use
+* 2026-10-15 | Handoff: CLI doorbell fails on an open thread; Codex rings Claude by computer use
+* 2026-10-15 | Project state: doorbell delivery proven Claude to Codex
+* 2026-10-15 | Handoff: record the proven Claude-to-Codex doorbell and the Windows app name
+* 2026-10-15 | Project state: record the Codex-to-Claude handoff contract and skill
+* 2026-10-15 | Add the Codex-to-Claude handoff contract and the codex-handoff skill
+* 2026-10-15 | Project state: record the GRE/AFOQT-under-Certs build and the history section
+* 2026-10-15 | Docs: GRE and AFOQT under Certs with the history section; persistence note for the round keys
+* 2026-10-15 | Certs chooser: GRE and AFOQT chips, the full one-test layout, and From your history on every cert and test
+* 2026-10-15 | GRE and AFOQT rounds through the Certs round store; answer history for every module
+* 2026-10-15 | Project state: final Stats page arrangement
+* 2026-10-15 | Stats page: compact header and uniform controls back, no date recap line
+* 2026-10-15 | Project state: note the Stats rating heading change
+* 2026-10-15 | Stats page: Update now under the artwork, Stats rating as a plain heading with one line
+* 2026-10-15 | Project state: note the Stats layout revert
+* 2026-10-15 | Revert "Stats page: smaller header, uniform control row, Update now under the artwork, rules and debug at the bottom"
+* 2026-10-15 | Project state: record the October 14-15 Hub UI and performance changes
+* 2026-10-15 | Word Game landing: title-only practice cards, hardest words as one strip, say which ledger the history reads
+* 2026-10-15 | Word Game practice cards: title and description only, no open line or minimum height
+* 2026-10-15 | Word Game landing: clickable priority tiles, Stats target tile and a From your history section
+* 2026-10-15 | Certs landing in Word Game order; round box shows a fixed average time, not a clock
+* 2026-10-15 | Certs practice: one cert at a time, rounds of ten with a round review, slim payloads
+| * 2026-10-16 | Checkpoint 55: AUDIT-GOD-HANDOFF HEAD note (claude/orchestrator-audit-20261015-run2)
+| * 2026-10-16 | Checkpoint 54: AUDIT-GOD-HANDOFF.md for Codex Audit God
+| * 2026-10-16 | Checkpoint 53: correct the HEAD time note
+| * 2026-10-16 | Checkpoint 52: record main HEAD 43736ee (performance-session commits)
+| * 2026-10-16 | Checkpoint 51 (final): run complete; NLA F057 v3 accepted; all leads stopped
+| * 2026-10-16 | Checkpoint 50: C++ F11 rev 2 to Audit God (C++ stopped); NLA tiny F057 v3
+| * 2026-10-16 | Checkpoint 49: LA16 v3.1 accepted for Audit God; LA stopped
+| * 2026-10-16 | Checkpoint 48: C++ F11 revision 1 review recorded; scoped revision 2 approved
+| * 2026-10-16 | Checkpoint 47: NLA F057 v1 review recorded; narrow v2 approved
+| * 2026-10-16 | Checkpoint 46: reset reached; NLA F057 review go and DECISION-la-07 sent
+| * 2026-10-16 | Checkpoint 45: LA16 diagnostic 2 verified; DECISION-la-07 held for the reset
+| * 2026-10-16 | Checkpoint 44: LA16 v3 escalated again (third forecast failure)
+| * 2026-10-16 | Checkpoint 43: NLA F057/SUP09 author packet recorded; review after the reset
+| * 2026-10-16 | Checkpoint 42: C++ C02-F10 revision 2 accepted; F11 next
+| * 2026-10-16 | Checkpoint 41: NLA CODE1 lows overlay accepted; F057/SUP09 next
+| * 2026-10-16 | Checkpoint 40: C++ C02-F10 revision 1 accepted (qualified)
+| * 2026-10-16 | Checkpoint 39: LA16 escalation result; DECISION-la-05 (targeted v3)
+| * 2026-10-15 | Checkpoint 38: LA16 v2 escalated to PerfGod
+| * 2026-10-15 | Checkpoint 37: NLA HANDBACK-09; DECISION-nla-07 (option A)
+| * 2026-10-15 | Checkpoint 36: NLA C04 guard overlay accepted; steer to NLA-001
+| * 2026-10-15 | Checkpoint 35: NLA CODE1 MATLAB overlay v3 accepted for Audit God
+| * 2026-10-15 | Checkpoint 34: F09 M1 escalation result; DECISION-cpp-04; NLA decision delivered
+| * 2026-10-15 | Checkpoint 33: five lead reports decided; C++ F09 M1 escalated to PerfGod
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 32: Virtualization V02 v2 accepted for Audit God; V03 blocked on a root assignment
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 31: wrap-up corrected; weekly cut-off 96%; four leads continue, three finish their review
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 30: wrap-up results recorded (partial reviews; unreviewed Fable successor packet)
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 29: user wrap-up STOP notes for every lead; wrap-up files received so far
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 28: WRAP UP NOW broadcast at the human's order; final HANDOFF
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 27: Virtualization re-included; EA, RA and Calculus pause after in-flight work
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 26: the human narrows the run to Foundational LA, C++ SED and Numerical LA
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 25: five-hour reset; seven resume messages sent
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 24: escalation rule refined (two same-reason failures -> PerfGod diagnostic)
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 23: temporary three-tries escalation rule (lead -> orchestrator -> PerfGod -> Fable)
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 22: human authorizes two Calculus G source-only bindings for Audit God
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 21: Fable Calculus G scoping verified; successor packet assigned for after the reset
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 20: external C01 F07 feasibility result recorded; attempt 11 held for Audit God
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 19: human confirmed the 90% wrap-up usage rule; resumes queued for 02:30Z
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 18: EA and NLA usage pauses; relayed usage-rule change logged
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 17: C++ and Virtualization usage pauses, DECISION-cpp-02, DECISION-virt-01 delivered
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 16: C++ usage pause logged
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 15: Foundational LA HANDBACK-03 (LA17 state) verified, DECISION-la-03
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 14: Calculus usage pause logged; HANDOFF updated
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 13: Foundational LA HANDBACK-02 (LA16 review) verified, DECISION-la-02
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 12: Virtualization HANDBACK-01 verified, DECISION-virt-01; RA proposal decided
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 11: RA HANDBACK-02 (MCO V2) verified, DECISION-ra-02
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 10: EA HANDBACK-02 (F036 v3) verified, DECISION-ea-02
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 09: NLA HANDBACK-03 (F020) verified, DECISION-nla-03
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 08: Calculus HANDBACK-01 verified, DECISION-calc-01
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 07: Foundational LA HANDBACK-01 verified, DECISION-la-01
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 06: RA HANDBACK-01 and NLA HANDBACK-02 verified
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 05: NLA HANDBACK-01 verified, DECISION-nla-01, timestamp correction
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 04: EA HANDBACK-01 verified, DECISION-ea-01
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 03: C++ HANDBACK-01 verified, DECISION-cpp-01
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 02: seven course leads started
+| * 2026-10-15 | Claude orchestrator v1 checkpoint 01: read receipt, baselines and seven lead prompts
+|/  
+* 2026-10-15 | Add the performance handoff from the Claude sessions to the Codex perf chat
+* 2026-10-15 | Stats page: smaller header, uniform control row, Update now under the artwork, rules and debug at the bottom
+* 2026-10-14 | Check Math sources twice per answer, reuse the validated history and refresh the math_adaptive pin
+* 2026-10-14 | Record page-load latency findings, the static 304 and Daily health-card deployment, and what remains
+* 2026-10-14 | Answer 304 for unchanged static files and keep only the health card in the Daily payload
+* 2026-10-14 | Record the drill/AFOQT/home latency deployment and the snapshot pin rule
+* 2026-10-14 | Refresh the trigonometry source snapshot pin for hub_stats.py
+* 2026-10-14 | Reuse the frozen day for older drills, trim AFOQT reads and shrink the home stats fetch
+| * 2026-10-15 | Claude orchestrator checkpoint 33: C++ F07 chapter unit v2 review result (claude/orchestrator-audit-20261015)
+| * 2026-10-15 | Claude orchestrator checkpoint 32: NLA F055 review result
+| * 2026-10-15 | Claude orchestrator checkpoint 31: prompt for Codex Audit God
+| * 2026-10-15 | Claude orchestrator checkpoint 30: post-wrap-up notes
+| * 2026-10-15 | Claude orchestrator checkpoint 29: late NLA review result recorded for Audit God
+| * 2026-10-15 | Claude orchestrator checkpoint 28 (wrap-up): all workers stopped, handover to Codex Audit God
+| * 2026-10-15 | Claude orchestrator checkpoint 27: post-stop worker reports
+| * 2026-10-15 | Claude orchestrator checkpoint 26 (final for this run): handoff and integrity results
+| * 2026-10-15 | Claude orchestrator checkpoint 25: NLA F016-F019 v3 repairs accepted for Audit God; ALAFF labs authored
+| * 2026-10-15 | Claude orchestrator checkpoint 24: NLA pre-screen v3, accepted-packet exposure escalated, first ALAFF supplement
+| * 2026-10-15 | Claude orchestrator checkpoint 23: C++ F06 grading v5 accepted for Audit God; weekly guard
+| * 2026-10-15 | Claude orchestrator checkpoint 22: C++ F06 final round (v5)
+| * 2026-10-15 | Claude orchestrator checkpoint 21: LA07 assignment draft needs changes; workers paused for the reset
+| * 2026-10-15 | Claude orchestrator checkpoint 20: ALAFF coverage audit accepted; NLA follows ALAFF week order
+| * 2026-10-15 | Claude orchestrator checkpoint 19: repairs staged, reviews waiting for the usage reset
+| * 2026-10-15 | Claude orchestrator checkpoint 18: shared parse_math defect escalated; NLA F017/F018 need changes
+| * 2026-10-15 | Claude orchestrator checkpoint 17: ALAFF coverage audit v2 needs a small v3
+| * 2026-10-15 | Claude orchestrator checkpoint 16: LA06 round 2 and the batch text correction
+| * 2026-10-15 | Claude orchestrator checkpoint 15: C++ F06 needs a v4; NLA and ALAFF interims
+| * 2026-10-15 | Claude orchestrator checkpoint 14: ALAFF coverage audit v1 needs changes
+| * 2026-10-15 | Claude orchestrator checkpoint 13: virtualization scoping v3 accepted; Phase A proposed
+| * 2026-10-14 | Claude orchestrator checkpoint 12: NLA SOURCE v2, F016 and F014 repair accepted for Audit God
+| * 2026-10-14 | Claude orchestrator checkpoint 11: ALAFF audit interim results
+| * 2026-10-14 | Claude orchestrator checkpoint 10: LA06 needs changes; message-delivery fix for goal-driven workers
+| * 2026-10-14 | Claude orchestrator checkpoint 9: C++ F03 continuation V2 accepted (source-only), F06 needs changes
+| * 2026-10-14 | Claude orchestrator checkpoint 8: user direction for the January UT courses
+| * 2026-10-14 | Claude orchestrator checkpoint 7: LA05 correction v5 accepted for Audit God
+| * 2026-10-14 | Claude orchestrator checkpoint 6: virtualization scoping proposal accepted (proposal only)
+| * 2026-10-14 | Claude orchestrator checkpoint 5: NLA F013/F015 accepted for Audit God, F014 needs changes
+| * 2026-10-14 | Claude orchestrator checkpoint 4: LA01 map V2 and LA02 harness v2 accepted for Audit God
+| * 2026-10-14 | Claude orchestrator checkpoint 3: LA05 v4 content review -> NEEDS-CHANGES (v5)
+| * 2026-10-14 | Claude orchestrator checkpoint 2: LA01 map V2 run, C++ and LA interim decisions
+| * 2026-10-14 | Claude orchestrator checkpoint 1: setup, first hand-backs, Git incident
+|/  
+* 2026-10-14 | Save README, home page shell and navigation/startup test updates
+* 2026-10-14 | Save C++ design-patterns learning package data and coordination notes
+* 2026-10-14 | Save report artwork policy, reminder pictures and Stats presentation updates
+* 2026-10-14 | Save Time clients: Android website trial, Chrome site limiter, tray and hub links
+* 2026-10-14 | Save Hub operational diagnostics, Khan import recovery, Rosetta parts and HTTPS setup
+* 2026-10-14 | Save Chess expansion: puzzles, Glicko rating, clocks and lessons
+* 2026-10-14 | Save Math curriculum, lesson practice and adaptive runtime work in progress
+* 2026-10-14 | Save answer-latency repairs, GRE reliability fixes and their tests
+| * 2026-10-14 | Add Claude intermediate handoff, LA05 v4 candidate and independent reviews (claude/intermediate-handoff-20261014)
+|/  
+* 2026-10-09 | Save final book review recovery checkpoint
+* 2026-10-09 | Preserve newer book reviews and curriculum checkpoint
+* 2026-10-08 | Back up Study Hub source and curriculum recovery packages
+* 2026-09-24 | Adapt daily targets downward and progress treadmill by weekly half minutes
+*   2026-09-24 | Merge remote-tracking branch 'origin/main' into codex/automatic-rosetta-counts
+|\  
+| * 2026-09-24 | Scale small reminder pictures to fill the display area
+| * 2026-09-23 | Clean complete-head reminder cutouts
+* | 2026-09-24 | Count Rosetta practices automatically and reconcile overnight targets
+|/  
+* 2026-09-23 | Document historical Stats coverage from June 20
+*   2026-09-23 | Merge current Hub changes into durable study rounds
+|\  
+| * 2026-09-23 | Save Time dashboard, reports, reminders, and client updates
+* | 2026-09-23 | Preserve vocabulary rounds and cap progressive Rosetta practice at three
+|/  
+* 2026-09-23 | Grow completed study targets gradually and show practice progress
+* 2026-09-23 | Show only the score inside Stats circles
+* 2026-09-23 | Add illustrated Stats cards with a separate points debug view
+* 2026-09-23 | Anchor Stats circles to each artwork and resume Word Game on return
+* 2026-09-23 | Record verified live Stats and saved-round deployment
+* 2026-09-23 | Add recorded points to today's running score before day-end adjustments
+* 2026-09-23 | Show earned points and current Stats, and preserve certification rounds
+| * 2026-09-30 | Codex worktree snapshot: startup-cleanup
+| | * 2026-09-30 | Codex worktree snapshot: startup-cleanup
+| |/  
+|/|   
+* | 2026-09-17 | Record verified live deployment of colored Time bars
+* | 2026-09-17 | Keep chart deployment notes separate from classification closeout
+* |   2026-09-17 | Merge remote-tracking branch 'origin/main' into codex/time-productivity-bars
+|\ \  
+| * | 2026-09-17 | Record live statistics performance and September history backfill
+| * | 2026-09-17 | Merge remote-tracking branch 'origin/main' into codex/stats-history-performance
+| |\| 
+| | *   2026-09-17 | Merge remote-tracking branch 'origin/main' into codex/calibre-conversion-recovery (codex/email-reports-archive)
+| | |\  
+| | * | 2026-09-17 | Fix stalled Calibre conversions and keep library navigation available
+| * | | 2026-09-17 | Load vocabulary totals before the ledger and support historical score backfill
+| | |/  
+| |/|   
+* | | 2026-09-17 | Keep the original Time chart layout and change only bar colors
+* | | 2026-09-17 | Stack Time duration bars by productivity
+|/ /  
+* | 2026-09-17 | Record verified live score and Word Game navigation deployment
+* | 2026-09-17 | Merge remote-tracking branch 'origin/main' into codex/daily-reports-scoring
+|\| 
+| * 2026-09-16 | Record verified Time classification deployment (codex/time-classification-review)
+* | 2026-09-17 | Move vocabulary stats into Word Game and give holistic scores the Stats route
+* | 2026-09-16 | Verify calendar score integration and preserve evidence bounds
+* | 2026-09-16 | Merge branch 'codex/time-productivity' into codex/daily-reports-scoring
+|\| 
+| *   2026-09-16 | Merge branch 'main' into codex/time-productivity
+| |\  
+| | * 2026-09-16 | Keep library browsing untimed and expose PDF chapters
+| * | 2026-09-16 | Add editable productivity classification to Time reports
+* | | 2026-09-16 | Implement holistic daily scoring and calendar reviews
+* | |   2026-09-16 | Merge branch 'main' into codex/daily-reports-scoring
+|\ \ \  
+| | |/  
+| |/|   
+| * | 2026-09-16 | Record verified Reading deployment
+| |/  
+| * 2026-09-16 | Keep reading-elsewhere confirmations separate from reader sessions
+| *   2026-09-16 | Merge remote-tracking branch 'origin/main' into codex/epub-calibre-reader
+| |\  
+| | * 2026-09-16 | Record verified Hub speed deployment
+| | *   2026-09-16 | Merge pull request #2 from TheHarryDoyle/codex/hub-load-performance
+| | |\  
+| | | * 2026-09-16 | Render Hub immediately and bound Avalon dashboard reads
+| | |/  
+| * | 2026-09-16 | Connect Daily Reading to saved books and simple completion
+| * | 2026-09-16 | Add native EPUB reader and optional Calibre bridge
+| |/  
+* / 2026-09-16 | Preserve approved holistic scoring design
+|/  
+| * 2026-09-30 | Codex worktree snapshot: startup-cleanup
+|/  
+| * 2026-09-17 | On codex/email-reports-archive: autostash (refs/stash)
+|/| 
+| * 2026-09-17 | index on codex/email-reports-archive: 5fcc686 Verify signed Android download and record Hub deployment
+|/  
+* 2026-09-16 | Verify signed Android download and record Hub deployment (codex/time-tracking-refinements)
+* 2026-09-16 | Add Android app-time client with home Wi-Fi-only uploads
+* 2026-09-16 | Add per-device time tracking, unified history, and reporting plans
+* 2026-09-16 | Fix Rosetta collector tab restoration and login verification
+* 2026-09-13 | Record Duolingo pause and update Daily dashboard wording
+* 2026-09-07 | Record branch cleanup and deferred activity tracking discussion
+* 2026-09-07 | Run Hub collectors without command windows
+*   2026-09-04 | Merge remote-tracking branch 'origin/main' into codex/daily-provider-autofill
+|\  
+| * 2026-09-04 | Preserve progress on save errors and correct daily carryover
+* | 2026-08-23 | Add Security+ two-week certification practice
+|/  
+* 2026-08-21 | Reduce vocabulary daily plan to 50 questions
+* 2026-08-03 | Record Hub collector acceptance
+* 2026-08-03 | Use the Hub local task identity
+* 2026-08-03 | Enforce Hub-only provider automation
+* 2026-08-03 | Record Rosetta autofill deployment
+* 2026-08-03 | Count dated Rosetta activity automatically
+* 2026-08-03 | Automate bounded Rosetta completion tracking
+* 2026-07-22 | Record Hub CodeChef collector acceptance
 * 2026-07-22 | Run signed CodeChef collector on Hub
 * 2026-07-22 | Document CodeChef deployment status
 * 2026-07-21 | Track CodeChef dashboard progress history
 * 2026-07-21 | Document Hub SSH and activity retrospectives
 * 2026-07-21 | Add Daily provider auto-fill
-* 2026-07-21 | Plan personal health composite (main)
+* 2026-07-21 | Plan personal health composite
 * 2026-07-21 | Align health dashboard section separators
 * 2026-07-21 | Clarify health metrics and collapse workouts
 * 2026-07-21 | Fix Google Health daily activity refresh
@@ -255,32 +510,32 @@ This public-safe graph includes every commit reachable from the preserved real b
 * 2026-06-29 | Simplify daily goal and track word game time
 * 2026-06-29 | Fix duplicate word game answer clicks
 *   2026-06-26 | Merge branch 'codex/afoqt-practice-module'
-|\
-| * 2026-06-26 | Add AFOQT saved answer review cards (codex/afoqt-practice-module)
+|\  
+| * 2026-06-26 | Add AFOQT saved answer review cards
 * |   2026-06-26 | [sanitized: merge synthesized-practice feature branch]
-|\ \
-| * | 2026-06-26 | [sanitized: enhance synthesized-practice flows] (codex/certifications-practice)
-| |/
+|\ \  
+| * | 2026-06-26 | [sanitized: enhance synthesized-practice flows]
+| |/  
 * |   2026-06-26 | [sanitized: merge timed-practice feature branch]
-|\ \
-| * | 2026-06-26 | [sanitized: add timed synthesized-practice review flow] (codex/gre-practice-module)
-| |/
+|\ \  
+| * | 2026-06-26 | [sanitized: add timed synthesized-practice review flow]
+| |/  
 * |   2026-06-26 | Merge branch 'codex/math-practice-module'
-|\ \
-| * | 2026-06-26 | Split MathPractice module (codex/math-practice-module)
-| |/
+|\ \  
+| * | 2026-06-26 | Split MathPractice module
+| |/  
 * |   2026-06-26 | Merge branch 'codex/content-ingestion-routes'
-|\ \
-| * | 2026-06-26 | [sanitized: add synthesized root-practice routes] (codex/content-ingestion-routes)
-| |/
+|\ \  
+| * | 2026-06-26 | [sanitized: add synthesized root-practice routes]
+| |/  
 * |   2026-06-26 | Merge branch 'codex/wordgame-vocab-stats'
-|\ \
-| * | 2026-06-26 | Improve Word Game stats queues (codex/wordgame-vocab-stats)
-| |/
-* / 2026-06-26 | Add FFmpeg trim for daily voice notes (codex/daily-operations-voice-obsidian)
-|/
-| * 2026-06-26 | Checkpoint shared study hub WIP (codex/rescue-shared-wip-20260626)
-|/
+|\ \  
+| * | 2026-06-26 | Improve Word Game stats queues
+| |/  
+* / 2026-06-26 | Add FFmpeg trim for daily voice notes
+|/  
+| * 2026-06-26 | Checkpoint shared study hub WIP (origin/codex/rescue-shared-wip-20260626)
+|/  
 * 2026-06-26 | [sanitized: improve daily notes and synthesized-practice workflow]
 * 2026-06-24 | [sanitized: expand synthesized question coverage]
 * 2026-06-24 | [sanitized: add synthesized question workflows]
