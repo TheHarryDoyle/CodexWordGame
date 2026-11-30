@@ -12,7 +12,7 @@ The project can run after its dependencies are installed. Optional integrations 
 
 ## Preserved Development History
 
-[`DEVELOPMENT_HISTORY.md`](DEVELOPMENT_HISTORY.md) renders all 166 commits reachable from the real branch heads with their dates, public-safe subjects, and actual parent relationships. It shows the June 26 branch fan-out and six real merges, the line incorporated without a dedicated merge commit, the unmerged rescue checkpoint, and the later six-commit provider branch whose GitHub PR merge was only synthetic. Hashes, author metadata, emails, and private deployment details are omitted.
+[`DEVELOPMENT_HISTORY.md`](DEVELOPMENT_HISTORY.md) renders all 990 commits (refreshed November 30, 2026) reachable from the real branch heads with their dates, public-safe subjects, and actual parent relationships. It shows the June 26 branch fan-out and six real merges, the line incorporated without a dedicated merge commit, the unmerged rescue checkpoint, and the later six-commit provider branch whose GitHub PR merge was only synthetic. Hashes, author metadata, emails, and private deployment details are omitted.
 
 ## Publication Boundary
 
